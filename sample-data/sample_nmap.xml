@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" args="nmap -sV -F 10.0.40.10" start="1723555200" version="7.92">
+  <host starttime="1723555200" endtime="1723555210">
+    <status state="up" reason="echo-reply"/>
+    <address addr="10.0.40.10" addrtype="ipv4"/>
+    <hostnames>
+      <hostname name="metasploitable-lab.local" type="PTR"/>
+    </hostnames>
+    <ports>
+      <port protocol="tcp" portid="21">
+        <state state="open" reason="syn-ack"/>
+        <service name="ftp" product="vsftpd" version="2.3.4" method="probed"/>
+      </port>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="syn-ack"/>
+        <service name="http" product="Apache httpd" version="2.2.8" extrainfo="(Ubuntu)" method="probed"/>
+      </port>
+      <port protocol="tcp" portid="3306">
+        <state state="open" reason="syn-ack"/>
+        <service name="mysql" product="MySQL" version="5.0.51a-3ubuntu5" method="probed"/>
+      </port>
+    </ports>
+  </host>
+</nmaprun>

@@ -1,0 +1,21 @@
+{
+  "name": "ip-detector-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RedOps AI — AI-Assisted Penetration Testing & Attack-Surface Analysis Platform",
+  "scripts": {
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"bgBlue.bold,bgGreen.bold\" \"python -m uvicorn main:app --app-dir backend --host 127.0.0.1 --port 8000 --reload\" \"npm run dev --prefix frontend\"",
+    "dev:all": "npm run dev",
+    "dev:backend": "python -m uvicorn main:app --app-dir backend --host 127.0.0.1 --port 8000 --reload",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "test": "python -m pytest -o pythonpath=backend tests/",
+    "start": "npm run dev"
+  },
+  "keywords": [],
+  "author": "Hardeep Singh",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

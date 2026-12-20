@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" args="nmap -sV -F 192.168.56.10" start="1723555200" version="7.92">
+  <comment>SIMULATED LAB DATA — Sample Nmap Scan Result for RedOps AI Academic Demonstration</comment>
+  <host starttime="1723555200" endtime="1723555210">
+    <status state="up" reason="echo-reply"/>
+    <address addr="192.168.56.10" addrtype="ipv4"/>
+    <hostnames>
+      <hostname name="win-lab-server.local" type="PTR"/>
+    </hostnames>
+    <ports>
+      <port protocol="tcp" portid="21">
+        <state state="open" reason="syn-ack"/>
+        <service name="ftp" product="vsftpd" version="2.3.4" method="probed"/>
+      </port>
+      <port protocol="tcp" portid="80">
+        <state state="open" reason="syn-ack"/>
+        <service name="http" product="Apache httpd" version="2.2.8" extrainfo="(Ubuntu)" method="probed"/>
+      </port>
+      <port protocol="tcp" portid="445">
+        <state state="open" reason="syn-ack"/>
+        <service name="microsoft-ds" product="Windows SMB" version="v1/v2" method="probed"/>
+      </port>
+      <port protocol="tcp" portid="3389">
+        <state state="open" reason="syn-ack"/>
+        <service name="ms-wbt-server" product="Microsoft RDP" version="TLS 1.2" method="probed"/>
+      </port>
+    </ports>
+  </host>
+</nmaprun>
